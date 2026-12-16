@@ -1,0 +1,5 @@
+{
+  "target_lufs": -16.5,
+  "wav": true,
+  "notes": "Toad Records songs. Renders land in out/monster_band/ (mp3 + wav + beat map json). monster_band is the game's working title."
+}

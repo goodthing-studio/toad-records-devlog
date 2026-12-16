@@ -1,0 +1,13 @@
+The recordings in music/tracks/ (32 songs from the game Toad Records) and the
+song files in music/source/songs/ are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+You may use them in anything (games, videos, streams, commercial projects),
+change them and remix them, as long as you give credit, for example:
+
+  Music: "<song title>" from Toad Records by Good Thing Studio (CC BY 4.0)
+  https://toadrecords.goodthing.app
+
+The instrument recordings used to render the songs are CC0 / public domain or
+free for any music (see music/source/docs/LIBRARY.md); they are not included.
